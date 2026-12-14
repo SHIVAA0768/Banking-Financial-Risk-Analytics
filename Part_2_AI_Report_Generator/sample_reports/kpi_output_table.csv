@@ -1,0 +1,12 @@
+KPI,Value,Raw_Value
+Total customers,500,500.0
+Total loans (in scope),647,647.0
+Total loan amount,"Rs. 1,245,348,000",1245348000.0
+Average loan amount,"Rs. 1,924,804",1924803.71
+Total repayment amount due,"Rs. 163,142,304",163142304.0
+Repayments received,"Rs. 158,534,644",158534644.0
+Outstanding amount,"Rs. 5,007,482",5007482.0
+Overdue loans,128,128.0
+Overdue loans %,19.78%,19.78
+Overdue balance,"Rs. 4,887,801",4887801.0
+Collection rate %,97.18%,97.18
